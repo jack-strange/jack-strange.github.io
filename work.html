@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spatial Work — Jack Strange</title>
+  <meta name="description" content="Selected spatial analytics, streetspace network modelling, urban morphology, and volumetric massing studies by Jack Strange.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;450;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="index.html">Jack Strange — Spatial Analytics &amp; Urbanism</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="site-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="work.html" aria-current="page">Spatial Work</a></li>
+          <li><a href="editorial.html">Editorial</a></li>
+          <li><a href="critique.html">Urban Critique</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-container">
+    <header class="page-masthead">
+      <div>
+        <span class="eyebrow">Section 01 · Empirical Projects &amp; Applied Practice</span>
+        <h1>Spatial Work</h1>
+      </div>
+      <p class="masthead-lead">
+        Quantitative street-network analysis, computational urban morphometrics, 3D volumetric massing, and commercial development appraisals across British and international urban contexts.
+      </p>
+    </header>
+
+    <section aria-label="Selected Spatial Projects">
+      <div class="work-grid">
+        <!-- FIG 1.1: Bristol Streetspace & Cycle Provision Matrix -->
+        <article class="work-card" id="fig-1-1">
+          <div class="media-frame" data-asset-slot="media/work/fig-1-1-bristol-streetspace.webp">
+            <div class="svg-fallback" aria-hidden="true">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+                <rect width="800" height="500" fill="#efece4" />
+                <!-- OS Terrain 5 Contours -->
+                <g fill="none" stroke="#c8c3b6" stroke-width="1.1">
+                  <path d="M 0 120 C 180 95, 330 165, 510 120 C 640 88, 720 110, 800 85" />
+                  <path d="M 0 185 C 190 155, 345 225, 520 175 C 655 138, 735 162, 800 142" />
+                  <path d="M 0 255 C 210 225, 360 290, 540 238 C 670 198, 745 215, 800 198" />
+                  <path d="M 0 340 C 230 305, 390 365, 570 315 C 690 280, 755 295, 800 280" />
+                </g>
+                <!-- River Avon Corridor -->
+                <path d="M -10 385 C 175 340, 330 420, 515 365 C 645 326, 725 352, 810 335" fill="none" stroke="#9ab8c2" stroke-width="14" opacity="0.65" />
+                <!-- sDNA Network Centrality & Deficit Segments -->
+                <g fill="none" stroke-linecap="round">
+                  <line x1="95" y1="70" x2="415" y2="275" stroke="#1b4d5c" stroke-width="2.2" />
+                  <line x1="415" y1="275" x2="715" y2="145" stroke="#1b4d5c" stroke-width="2.4" />
+                  <line x1="415" y1="275" x2="640" y2="430" stroke="#1b4d5c" stroke-width="1.8" />
+                  <line x1="150" y1="420" x2="415" y2="275" stroke="#b3472f" stroke-width="4.2" />
+                  <line x1="255" y1="145" x2="415" y2="275" stroke="#b3472f" stroke-width="3.8" />
+                  <line x1="415" y1="275" x2="545" y2="195" stroke="#b3472f" stroke-width="4" />
+                  <line x1="255" y1="145" x2="545" y2="195" stroke="#647c85" stroke-width="1.4" stroke-dasharray="5 4" />
+                  <line x1="150" y1="420" x2="465" y2="395" stroke="#647c85" stroke-width="1.4" />
+                </g>
+                <g fill="#16181a" font-family="monospace" font-size="11">
+                  <text x="26" y="36">N = 14,800 SEGMENTS · OS TERRAIN 5 + sDNA BtE</text>
+                  <rect x="26" y="452" width="14" height="5" fill="#b3472f" />
+                  <text x="48" y="458">HIGH CENTRALITY / STEEP GRADIENT DEFICIT</text>
+                </g>
+              </svg>
+            </div>
+            <img class="asset-img" src="media/work/fig-1-1-bristol-streetspace.webp" alt="Bristol Streetspace and Cycle Provision Matrix map showing slope impedance and sDNA centrality across 14,800 street segments" loading="lazy">
+            <span class="slot-indicator">media/work/fig-1-1-bristol-streetspace.webp</span>
+          </div>
+
+          <div class="work-meta-bar">
+            <span class="plate-badge">FIG 1.1</span>
+            <span class="tool-tags">ESRI ArcGIS Pro · Python · SQL · sDNA</span>
+          </div>
+          <h2>Bristol Streetspace &amp; Cycle Provision Matrix</h2>
+          <p class="work-caption">
+            Extended Palominos’ streetspace allocation framework with OS Terrain 5 slope impedance and sDNA network centrality across 14,800 Bristol segments to pinpoint protected cycleway deficits.
+          </p>
+          <div class="work-card-footer">
+            <span>Scale: City-wide Network (Bristol, UK)</span>
+            <a href="https://github.com/jack-strange/bristol_streetsapce_analysis" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <!-- FIG 1.2: Dudley Town Centre Volumetric Massing -->
+        <article class="work-card" id="fig-1-2">
+          <div class="media-frame" data-asset-slot="media/work/fig-1-2-dudley-massing.webp">
+            <div class="svg-fallback" aria-hidden="true">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+                <rect width="800" height="500" fill="#ece9e0" />
+                <!-- Isometric Parcel Grid -->
+                <g stroke="#cbc6b8" stroke-width="1" fill="none">
+                  <path d="M 120 330 L 400 190 L 680 330 L 400 470 Z" />
+                  <path d="M 210 285 L 490 425" />
+                  <path d="M 305 238 L 585 378" />
+                  <path d="M 495 238 L 215 378" />
+                  <path d="M 590 285 L 310 425" />
+                </g>
+                <!-- Axonometric Mid-Rise Massing Blocks -->
+                <g stroke="#16181a" stroke-width="1.3">
+                  <!-- Block A -->
+                  <polygon points="250,310 330,270 330,185 250,225" fill="#d9d4c7" />
+                  <polygon points="330,270 405,308 405,223 330,185" fill="#bfb9aa" />
+                  <polygon points="250,225 330,185 405,223 325,263" fill="#f5f3ed" />
+                  <!-- Block B (Proposed Intensification Envelope) -->
+                  <polygon points="390,365 485,318 485,195 390,242" fill="#c7d6db" stroke="#1b4d5c" />
+                  <polygon points="485,318 565,358 565,235 485,195" fill="#9fb8c1" stroke="#1b4d5c" />
+                  <polygon points="390,242 485,195 565,235 470,282" fill="#e5eef1" stroke="#1b4d5c" />
+                </g>
+                <!-- Active Pedestrian Desire Link -->
+                <path d="M 180 385 L 365 295 L 595 205" fill="none" stroke="#b3472f" stroke-width="2.6" stroke-dasharray="7 5" />
+                <g fill="#16181a" font-family="monospace" font-size="11">
+                  <text x="26" y="36">AXONOMETRIC PARCEL ENVELOPE · 4–6 STOREY INTENSIFICATION</text>
+                  <text x="26" y="458">DASHED DATUM: ACTIVE PEDESTRIAN PERMEABILITY CORRIDOR</text>
+                </g>
+              </svg>
+            </div>
+            <img class="asset-img" src="media/work/fig-1-2-dudley-massing.webp" alt="Dudley Town Centre 3D volumetric massing scenario testing mid-rise residential intensification and active pedestrian links" loading="lazy">
+            <span class="slot-indicator">media/work/fig-1-2-dudley-massing.webp</span>
+          </div>
+
+          <div class="work-meta-bar">
+            <span class="plate-badge">FIG 1.2</span>
+            <span class="tool-tags">QGIS · Blender · Illustrator</span>
+          </div>
+          <h2>Dudley Town Centre Volumetric Massing</h2>
+          <p class="work-caption">
+            Coupled parcel-level GIS morphological constraints with 3D Blender massing scenarios to test mid-rise residential intensification and active pedestrian links around Dudley’s historic core.
+          </p>
+          <div class="work-card-footer">
+            <span>Scale: Town Centre Precinct (West Midlands, UK)</span>
+            <a href="critique.html#field-plates">View Clay Study →</a>
+          </div>
+        </article>
+
+        <!-- FIG 1.3: Doha Urban Morphology & Spatial Signatures -->
+        <article class="work-card" id="fig-1-3">
+          <div class="media-frame" data-asset-slot="media/work/fig-1-3-doha-signatures.webp">
+            <div class="svg-fallback" aria-hidden="true">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+                <rect width="800" height="500" fill="#f0ede5" />
+                <!-- Enclosed Tessellation Cells (Fine Historic Grain vs Superblock Grid) -->
+                <g stroke="#16181a" stroke-width="0.9">
+                  <!-- Compact Souq / Fine Grain Cluster -->
+                  <polygon points="90,140 145,125 160,175 105,195" fill="#1b4d5c" opacity="0.82" />
+                  <polygon points="145,125 205,135 195,185 160,175" fill="#1b4d5c" opacity="0.72" />
+                  <polygon points="105,195 160,175 180,230 120,245" fill="#1b4d5c" opacity="0.66" />
+                  <polygon points="160,175 195,185 225,235 180,230" fill="#1b4d5c" opacity="0.78" />
+                  <polygon points="205,135 260,150 245,205 195,185" fill="#3a6b7a" opacity="0.7" />
+                  <!-- Medium Compound Typology -->
+                  <rect x="295" y="125" width="95" height="82" fill="#c79b63" opacity="0.55" />
+                  <rect x="400" y="125" width="102" height="82" fill="#c79b63" opacity="0.45" />
+                  <rect x="295" y="218" width="95" height="92" fill="#c79b63" opacity="0.48" />
+                  <rect x="400" y="218" width="102" height="92" fill="#c79b63" opacity="0.62" />
+                  <!-- Peripheral Arterial Superblocks -->
+                  <polygon points="545,115 725,115 725,245 545,245" fill="#b3472f" opacity="0.28" />
+                  <polygon points="545,260 725,260 725,395 545,395" fill="#b3472f" opacity="0.36" />
+                </g>
+                <!-- Footprints inside tessellation -->
+                <g fill="#16181a">
+                  <rect x="112" y="148" width="24" height="22" />
+                  <rect x="162" y="145" width="22" height="20" />
+                  <rect x="130" y="198" width="26" height="22" />
+                  <rect x="322" y="148" width="42" height="36" />
+                  <rect x="428" y="148" width="46" height="36" />
+                  <rect x="605" y="158" width="60" height="44" />
+                  <rect x="612" y="305" width="54" height="48" />
+                </g>
+                <g fill="#16181a" font-family="monospace" font-size="11">
+                  <text x="26" y="36">28 ENCLOSED-TESSELLATION MORPHOMETRICS · 400m / 800m PANDANA REACH</text>
+                  <text x="26" y="458">CLUSTERS: COMPACT CORE · COMPOUND GRID · ARTERIAL SUPERBLOCK</text>
+                </g>
+              </svg>
+            </div>
+            <img class="asset-img" src="media/work/fig-1-3-doha-signatures.webp" alt="Doha Urban Morphology and Spatial Signatures classification map generated with momepy and pandana" loading="lazy">
+            <span class="slot-indicator">media/work/fig-1-3-doha-signatures.webp</span>
+          </div>
+
+          <div class="work-meta-bar">
+            <span class="plate-badge">FIG 1.3</span>
+            <span class="tool-tags">Python · GeoPandas · momepy · pandana</span>
+          </div>
+          <h2>Doha Urban Morphology &amp; Spatial Signatures</h2>
+          <p class="work-caption">
+            Computed 28 enclosed-tessellation morphometrics and pedestrian reachability metrics across Doha to classify rapid Gulf urbanisation into empirically legible spatial typologies.
+          </p>
+          <div class="work-card-footer">
+            <span>Scale: Metropolitan Agglomeration (Doha, Qatar)</span>
+            <a href="critique.html#field-plates">Inspect Matrix →</a>
+          </div>
+        </article>
+
+        <!-- FIG 1.4: Commercial Planning & Spatial Analysis -->
+        <article class="work-card" id="fig-1-4">
+          <div class="media-frame" data-asset-slot="media/work/fig-1-4-commercial-planning.webp">
+            <div class="svg-fallback" aria-hidden="true">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+                <rect width="800" height="500" fill="#eeebe3" />
+                <!-- Development Pipeline Bar & Skyline Profile + Site Capacity Grid -->
+                <g stroke="#c6c1b4" stroke-width="1">
+                  <line x1="60" y1="380" x2="740" y2="380" stroke="#16181a" stroke-width="1.4" />
+                  <line x1="60" y1="300" x2="740" y2="300" stroke-dasharray="4 4" />
+                  <line x1="60" y1="220" x2="740" y2="220" stroke-dasharray="4 4" />
+                  <line x1="60" y1="140" x2="740" y2="140" stroke-dasharray="4 4" />
+                </g>
+                <!-- Birmingham Skyline Pipeline Towers (Completed / Under Construction / Consented) -->
+                <g>
+                  <rect x="105" y="215" width="46" height="165" fill="#1b4d5c" />
+                  <rect x="165" y="155" width="52" height="225" fill="#1b4d5c" opacity="0.82" />
+                  <rect x="232" y="115" width="48" height="265" fill="#b3472f" opacity="0.85" />
+                  <rect x="295" y="185" width="54" height="195" fill="#7c8f96" />
+                </g>
+                <!-- Urban Extension Density & Walkover Appraisal Parcel Diagram -->
+                <g transform="translate(430, 115)">
+                  <rect x="0" y="0" width="270" height="245" fill="#fbfaf7" stroke="#16181a" stroke-width="1.2" />
+                  <path d="M 20 45 L 135 25 L 245 70 L 220 215 L 40 205 Z" fill="#dce5e8" stroke="#1b4d5c" stroke-width="1.4" />
+                  <line x1="40" y1="205" x2="245" y2="70" stroke="#b3472f" stroke-width="1.8" stroke-dasharray="5 4" />
+                  <circle cx="135" cy="122" r="44" fill="none" stroke="#16181a" stroke-dasharray="3 3" />
+                  <text x="16" y="232" font-family="monospace" font-size="10" fill="#16181a">DPH TRANSECT &amp; SITE WALKOVER</text>
+                </g>
+                <g fill="#16181a" font-family="monospace" font-size="11">
+                  <text x="26" y="36">DEVELOPMENT PIPELINE SYNTHESIS &amp; URBAN EXTENSION CAPACITY</text>
+                  <text x="26" y="458">LEFT: SKYLINE PIPELINE COHORTS · RIGHT: NET DENSITY APPRAISAL</text>
+                </g>
+              </svg>
+            </div>
+            <img class="asset-img" src="media/work/fig-1-4-commercial-planning.webp" alt="Commercial planning pipeline analysis and urban extension density appraisal diagrams" loading="lazy">
+            <span class="slot-indicator">media/work/fig-1-4-commercial-planning.webp</span>
+          </div>
+
+          <div class="work-meta-bar">
+            <span class="plate-badge">FIG 1.4</span>
+            <span class="tool-tags">CBRE · AECOM</span>
+          </div>
+          <h2>Commercial Planning &amp; Spatial Analysis</h2>
+          <p class="work-caption">
+            Synthesised multi-source development pipeline datasets for CBRE’s published Birmingham Skyline Report and conducted housing density and site-walkover appraisals for an AECOM urban extension bid.
+          </p>
+          <div class="work-card-footer">
+            <span>Context: Consultancy Practice (Birmingham &amp; Regional UK)</span>
+            <a href="about.html">Practice Ledger →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Jack Strange · Spatial Analytics &amp; Urbanism</span>
+      <div class="footer-links">
+        <a href="work.html">Spatial Work</a>
+        <a href="editorial.html">Editorial</a>
+        <a href="critique.html">Urban Critique</a>
+        <a href="about.html">About &amp; Colophon</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

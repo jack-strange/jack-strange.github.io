@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jack Strange — Spatial Analytics &amp; Urbanism</title>
+  <meta name="description" content="Spatial analytics, computational urban morphology, cartography, and urban critique by Jack Strange.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;450;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="index.html">Jack Strange — Spatial Analytics &amp; Urbanism</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="site-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="work.html">Spatial Work</a></li>
+          <li><a href="editorial.html">Editorial</a></li>
+          <li><a href="critique.html">Urban Critique</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-shell" aria-label="Urban Live Photo Showcase">
+      <div
+        class="live-photo-stage"
+        data-orientation="landscape"
+        data-asset-slot="media/hero/img_2638.webp | media/hero/img_2638.mp4"
+      >
+        <!-- Architectural Axial Survey SVG Fallback (hidden automatically once real media loads) -->
+        <div class="hero-svg-fallback svg-fallback" aria-hidden="true">
+          <svg viewBox="0 0 1600 960" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#151c21" />
+                <stop offset="52%" stop-color="#1f2c34" />
+                <stop offset="100%" stop-color="#13171a" />
+              </linearGradient>
+              <pattern id="surveyGrid" width="80" height="80" patternUnits="userSpaceOnUse">
+                <path d="M 80 0 L 0 0 0 80" fill="none" stroke="rgba(232,229,220,0.06)" stroke-width="1" />
+              </pattern>
+            </defs>
+            <rect width="1600" height="960" fill="url(#heroSky)" />
+            <rect width="1600" height="960" fill="url(#surveyGrid)" />
+            <g stroke="rgba(244,242,236,0.24)" stroke-width="1.15" fill="rgba(24,31,37,0.78)">
+              <polygon points="0,860 0,250 430,445 430,715" />
+              <polygon points="150,808 150,318 545,478 545,688" fill="rgba(29,39,46,0.82)" />
+              <polygon points="1600,880 1600,215 1070,455 1070,715" />
+              <polygon points="1390,805 1390,310 950,492 950,678" fill="rgba(28,38,45,0.84)" />
+            </g>
+            <g stroke="rgba(244,242,236,0.2)" stroke-width="0.9">
+              <line x1="0" y1="960" x2="770" y2="575" />
+              <line x1="560" y1="960" x2="770" y2="575" />
+              <line x1="940" y1="960" x2="770" y2="575" />
+              <line x1="1600" y1="940" x2="770" y2="575" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- Overlapping Slide Deck A (Active initial layer) -->
+        <div class="hero-slide is-active is-zooming" data-slide-deck="a" data-orientation="landscape">
+          <div class="slide-backdrop" aria-hidden="true">
+            <img class="backdrop-img" src="media/hero/img_2638.webp" alt="">
+          </div>
+          <div class="slide-media">
+            <div class="live-layer live-still">
+              <img
+                class="asset-img"
+                src="media/hero/img_2638.webp"
+                alt="Urban field observation Live Photograph (01 of 17) by Jack Strange"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="live-layer live-motion" aria-hidden="true">
+              <video class="asset-video" src="media/hero/img_2638.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overlapping Slide Deck B (Crossfade buffer layer) -->
+        <div class="hero-slide" data-slide-deck="b" data-orientation="landscape" aria-hidden="true">
+          <div class="slide-backdrop" aria-hidden="true">
+            <img class="backdrop-img" src="media/hero/img_3032.webp" alt="">
+          </div>
+          <div class="slide-media">
+            <div class="live-layer live-still">
+              <img
+                class="asset-img"
+                src="media/hero/img_3032.webp"
+                alt=""
+              >
+            </div>
+            <div class="live-layer live-motion" aria-hidden="true">
+              <video class="asset-video" muted loop playsinline preload="metadata"></video>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <!-- Editorial Hero Overlay (Positioned cleanly in row 2 between header and footer) -->
+        <div class="hero-overlay">
+          <div class="hero-top-bar">
+            <button class="live-pill" type="button" aria-pressed="false" title="Hover, touch-hold, or click to play Live Photo motion and pause slideshow">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span class="live-pill-label">Live · Hover or Hold</span>
+            </button>
+
+            <div class="scene-switcher" role="group" aria-label="Live Photo scene controls">
+              <button class="scene-btn" type="button" data-scene-prev aria-label="Previous Live Photo">←</button>
+              <button
+                class="scene-counter-btn"
+                type="button"
+                data-scene-step
+                title="Click to advance to next Live Photo"
+                aria-label="Scene 01 of 17 — click to advance to next scene"
+              >
+                <span data-scene-counter aria-live="polite">01 / 17</span>
+              </button>
+              <button class="scene-btn" type="button" data-scene-next aria-label="Next Live Photo">→</button>
+            </div>
+          </div>
+
+          <div class="hero-bottom-bar">
+            <div class="hero-statement">
+              <span class="eyebrow">Computational Morphology · Cartography · Urban Critique</span>
+              <h1>Decoding how street networks, topography, and built form shape everyday civic life.<br>Empirical spatial analysis paired with field-grounded urban criticism.</h1>
+            </div>
+            <a class="hero-cta" href="work.html">Enter Archive <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <!-- 2px Architectural Hairline Progress Bar (--accent-terracotta) -->
+        <div
+          class="hero-progress-track"
+          data-hero-progress-track
+          role="progressbar"
+          aria-label="Scene auto-advance timer (click track to jump to a scene)"
+          aria-valuemin="1"
+          aria-valuemax="17"
+          aria-valuenow="1"
+        >
+          <div class="hero-progress-fill" data-hero-progress-fill></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Jack Strange · British English Edition</span>
+      <div class="footer-links">
+        <a href="work.html">Spatial Work</a>
+        <a href="editorial.html">Editorial</a>
+        <a href="critique.html">Urban Critique</a>
+        <a href="about.html">About &amp; Colophon</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
