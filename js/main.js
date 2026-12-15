@@ -571,7 +571,9 @@
      ------------------------------------------------------------------------ */
   function initLightbox() {
     const dialog = document.getElementById("plate-lightbox");
-    const triggers = Array.from(document.querySelectorAll(".lightbox-trigger"));
+    const triggers = Array.from(document.querySelectorAll(".lightbox-trigger")).filter(
+      (el) => !el.closest("[hidden]")
+    );
     if (!dialog || !triggers.length) return;
 
     const stage = dialog.querySelector(".lightbox-stage");
